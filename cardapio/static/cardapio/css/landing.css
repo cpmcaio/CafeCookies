@@ -651,3 +651,10 @@ img { display: block; max-width: 100%; }
     .contato__inner { flex-direction: column; align-items: flex-start; }
     .contato__links { width: 100%; }
 }
+
+/* No mobile os cookies 3D passam por cima do texto. O canvas não captura toques
+   (index.js os escuta no .hero), então os botões continuam clicáveis.
+   Mesmo limite do isMobile em index.js. */
+@media (max-width: 767px) {
+    .hero__canvas { z-index: 2; pointer-events: none; }
+}
