@@ -293,16 +293,22 @@ img { display: block; max-width: 100%; }
     gap: 0.7rem;
     letter-spacing: 0.05em;
     color: var(--creme);
-    animation: spin 20s linear infinite;
+    animation: badge-balanco 7s ease-in-out infinite alternate;
     z-index: 1;
 }
 
-@keyframes spin {
-    to { transform: rotate(360deg); }
+/* vai e volta; limitado a ±60° para "FEITO" ficar sempre acima de "HORA" */
+@keyframes badge-balanco {
+    from { transform: rotate(-60deg); }
+    to   { transform: rotate(60deg); }
 }
 
-.hero__badge span { transform: rotate(0deg); animation: counter-spin 20s linear infinite; }
-@keyframes counter-spin { to { transform: rotate(-360deg); } }
+/* gira ao contrário do círculo para o texto continuar na horizontal */
+.hero__badge span { animation: badge-contra-balanco 7s ease-in-out infinite alternate; }
+@keyframes badge-contra-balanco {
+    from { transform: rotate(60deg); }
+    to   { transform: rotate(-60deg); }
+}
 
 .hero__scroll {
     position: absolute;
