@@ -154,7 +154,7 @@ img { display: block; max-width: 100%; }
     min-height: 100svh;
     display: flex;
     align-items: center;
-    padding: 3rem 5% 7rem;
+    padding: 3rem 5% 9rem; /* base reserva o espaço do indicador de scroll */
     overflow: hidden;
     background: var(--bege-suave);
 }
@@ -614,7 +614,7 @@ img { display: block; max-width: 100%; }
        O scroll fica absolutamente posicionado sem conflito. */
     .hero {
         align-items: flex-start;
-        padding: 3.5rem 6% 2rem;
+        padding: 3.5rem 6% 8rem;
     }
     .hero__content {
         display: flex;
@@ -633,7 +633,7 @@ img { display: block; max-width: 100%; }
         margin-bottom: 3.75rem;
     }
     .hero__scroll {
-        bottom: 4rem;
+        bottom: 1.5rem;
     }
     .hero__actions {
         flex-direction: column;
